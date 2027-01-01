@@ -1,0 +1,25 @@
+{
+  "exportedAt": "2027-01-01T11:02:49.559Z",
+  "users": [
+    {
+      "id": "usr_1798801320624_u6gkb",
+      "name": "PRAVIN KATARIYA",
+      "userId": "PRAVIN@1995",
+      "email": "vardhmanenterprise2018@gmail.com",
+      "password": "Pravin@1995",
+      "role": "Owner / Admin",
+      "createdAt": "1/1/2027"
+    }
+  ],
+  "categories": [],
+  "products": [],
+  "specs": [],
+  "customers": [],
+  "leads": [],
+  "quotations": [],
+  "orders": [],
+  "purchaseOrders": [],
+  "payments": [],
+  "followups": [],
+  "history": []
+}
